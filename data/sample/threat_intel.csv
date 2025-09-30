@@ -1,0 +1,5 @@
+indicator,value,severity,reason
+wallet,MIXER_X,high,Known mixing service
+wallet,SCAM_X,critical,Fraud ring hub
+wallet,RANSOM_ADDR_1,critical,Ransomware payout address
+domain,darkforum.example,medium,Illicit marketplace
